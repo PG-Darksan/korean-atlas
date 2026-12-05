@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>韓国語・韓国文化アトラス（Hangul &amp; Korea Atlas）— 日本人のためのハングル・発音・フレーズ・文化＆主要都市ガイド</title>
+  <meta
+    name="description"
+    content="日本人が韓国語を効率よく学べるインタラクティブ学習サイト。音声付きハングル反切表・パッチム7代表音・文字合成ラボ・日本語名ハングル変換・発音変化・実践フレーズ48選・ヘヨ体活用・韓国文化＆主要8都市マップ・実力クイズまで網羅。"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="韓国語・韓国文化アトラス — 日本人のための韓国語学習＆韓国ガイド" />
+  <meta
+    property="og:description"
+    content="ハングルの仕組み・音声付きフレーズ・発音変化・文法・韓国文化・主要8都市のインタラクティブ地図を1サイトで体系的に学べます。"
+  />
+  <meta property="og:url" content="https://pg-darksan.github.io/korean-atlas/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+JP:wght@600;700&family=Noto+Serif+KR:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="韓国語・韓国文化アトラス トップへ">
+        <span class="brand-seal" aria-hidden="true">한</span>
+        <span class="brand-text">
+          <span class="brand-title">韓国語・韓国文化アトラス</span>
+          <span class="brand-sub">Hangul &amp; Korea Atlas</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="メインナビゲーション">
+        <a class="nav-link" href="#hangul">ハングル</a>
+        <a class="nav-link" href="#labs">発音・変換ラボ</a>
+        <a class="nav-link" href="#phrases">フレーズ・文法</a>
+        <a class="nav-link" href="#culture">韓国文化</a>
+        <a class="nav-link" href="#cities">主要都市マップ</a>
+        <a class="nav-link" href="#quiz">実力クイズ</a>
+      </nav>
+
+      <div class="header-controls">
+        <button
+          type="button"
+          class="speed-toggle"
+          id="speech-speed-toggle"
+          aria-pressed="false"
+          title="韓国語音声の再生速度を切り替え"
+        >
+          <span aria-hidden="true">🔊</span>
+          <span class="speed-txt speed-val">1.0x 標準</span>
+        </button>
+
+        <a
+          class="header-counter"
+          href="#visitor-counter-panel"
+          title="サイト全体の来客数カウンターを見る"
+          aria-label="来客数カウンター"
+        >
+          <span class="vc-dot" id="header-vc-dot" aria-hidden="true"></span>
+          <span class="vc-label-txt">来客</span>
+          <strong id="header-visitor-count">---</strong>
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="メニューを開く"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-drawer" id="mobile-drawer" aria-label="モバイルナビゲーション">
+    <a class="nav-link" href="#hangul">01. ハングル完全ガイド</a>
+    <a class="nav-link" href="#labs">02. 動かして学ぶハングル実験室</a>
+    <a class="nav-link" href="#phrases">03. 実践フレーズ帳＆文法</a>
+    <a class="nav-link" href="#culture">04. 韓国の文化・歴史ガイド</a>
+    <a class="nav-link" href="#cities">05. 韓国の主要8都市マップ</a>
+    <a class="nav-link" href="#quiz">06. 実力チェッククイズ</a>
+  </nav>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-kicker">HANGUL · PHONETICS · CULTURE · CITIES</p>
+          <h1>ハングルの仕組みから、<br />韓国の文化と主要都市まで。</h1>
+          <p class="hero-lead">
+            日本語と語順・漢字語を共有する韓国語は、日本人にとって世界で最も親しみやすい外国語のひとつです。ネイティブ音声再生つきの反切表・文字組み立てラボ・日本語名ハングル変換・旅の実践フレーズから、食文化・礼儀作法・ソウルや釜山・済州島など8大都市の解説までを1冊のアトラスに凝縮しました。
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#hangul">ハングルを聴いて学ぶ →</a>
+            <a class="btn btn-vermilion" href="#cities">韓国8都市マップを見る</a>
+            <a class="btn btn-secondary" href="#labs">名前をハングル変換</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="hero-metric">
+              <span class="hero-metric-val">140文字+</span>
+              <span class="hero-metric-label">音声付きハングル＆パッチム</span>
+            </div>
+            <div class="hero-metric">
+              <span class="hero-metric-val">48フレーズ</span>
+              <span class="hero-metric-label">旅行・推し活・日常会話</span>
+            </div>
+            <div class="hero-metric">
+              <span class="hero-metric-val">7文化＆8都市</span>
+              <span class="hero-metric-label">伝統・現代・方言ガイド</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-stack">
+          <figure class="hero-artwork-frame" style="margin:0;">
+            <img
+              src="./assets/hero-seoul.jpg"
+              width="1376"
+              height="768"
+              alt="景福宮の丹青の軒先と南山Nソウルタワー、近代的なソウル市街を望むイラスト"
+              fetchpriority="high"
+            />
+            <figcaption class="hero-artwork-caption">
+              <span>景福宮（경복궁）と現代ソウルの風景</span>
+              <span class="kr" style="color:var(--indigo);font-weight:700;">한국어 ＆ 한국 문화</span>
+            </figcaption>
+          </figure>
+
+          <div class="daily-phrase-card" aria-label="今日の韓国語フレーズ">
+            <div>
+              <div class="daily-phrase-label">TODAY'S KOREAN PHRASE · 今日のひとこと</div>
+              <div class="daily-phrase-kr" id="daily-phrase-kr">오늘도 화이팅!</div>
+              <div class="daily-phrase-sub" id="daily-phrase-sub">オヌルド ファイティン！ — 今日も頑張ろう！</div>
+            </div>
+            <div class="daily-phrase-actions">
+              <button type="button" class="speak-btn" id="daily-phrase-speak" data-speak="오늘도 화이팅!">🔊 聴く</button>
+              <button type="button" class="btn btn-secondary btn-xs" id="daily-phrase-next" title="別のフレーズを表示">次へ ↻</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Local Learning Progress Strip -->
+    <div class="progress-strip" aria-label="学習進捗サマリー">
+      <div class="container progress-strip-inner">
+        <div class="progress-items">
+          <div class="progress-item">
+            <span>触れたハングル：</span>
+            <strong id="prog-hangul-count">0 / 140</strong>
+          </div>
+          <div class="progress-item">
+            <span>マイ単語帳（★）：</span>
+            <strong id="prog-phrase-count">0 件</strong>
+          </div>
+          <div class="progress-item">
+            <span>クイズ自己ベスト：</span>
+            <strong id="prog-quiz-best">未挑戦</strong>
+          </div>
+        </div>
+        <div class="progress-tip">※ 学習記録はお使いのブラウザに自動保存されます。すべての 🔊 ボタンで韓国語発音を再生できます。</div>
+      </div>
+    </div>
+
+    <!-- ====================================================================
+         SECTION 1: ハングル完全ガイド
+         ==================================================================== -->
+    <section class="section" id="hangul">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">01 · HANGUL FOUNDATION</p>
+            <h2 class="section-title">ハングル完全ガイド — 「仕組み」で覚える文字体系</h2>
+            <p class="section-desc">
+              ハングルは1443年に世宗大王が創製した科学的な表音文字です。<strong>子音（14基本＋5濃音）</strong>と<strong>母音（10基本＋11合成）</strong>をローマ字のように組み合わせるだけで、誰でも短時間で読めるようになります。
+            </p>
+          </div>
+        </div>
+
+        <div class="tabs-bar" id="hangul-tabs" role="tablist" aria-label="ハングル学習タブ">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab-target="panel-matrix">
+            反切表（14子音 × 10母音）
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="panel-extra-jamo">
+            濃音（5種）＆ 合成母音（11種）
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="panel-batchim">
+            パッチム（終声）と7つの代表音
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="panel-contrast">
+            日本人が迷う音の聴き分け道場
+          </button>
+        </div>
+
+        <!-- Tab 1: Interactive Hangul Matrix -->
+        <div class="tab-panel is-active" id="panel-matrix" role="tabpanel">
+          <div class="hangul-layout">
+            <div class="hangul-matrix-wrap">
+              <div class="matrix-toolbar">
+                <div style="font-size:0.86rem;color:var(--ink-secondary);">
+                  マスをクリックすると<strong>音声再生</strong>＆右側に<strong>口の形・発音のコツ</strong>を表示します（薄緑＝学習済み）
+                </div>
+                <span class="tag tag-indigo">全140音節</span>
+              </div>
+              <table class="hangul-table" id="hangul-matrix-table" aria-label="ハングル基本反切表"></table>
+            </div>
+
+            <aside class="card hangul-inspector" aria-label="選択中の文字の詳細">
+              <div class="inspector-char-stage">
+                <div class="inspector-glyph" id="insp-glyph">가</div>
+                <div>
+                  <div class="inspector-formula" id="insp-formula"></div>
+                  <div class="inspector-reading" id="insp-reading">ガ/カ (ga)</div>
+                  <div class="inspector-ipa" id="insp-ipa"></div>
+                  <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+                    <button type="button" class="speak-btn" id="insp-speak-btn" data-speak="가">🔊 発音を聴く</button>
+                    <button type="button" class="btn btn-secondary btn-xs" id="inspector-mark-learned">＋ 学習済みにマーク</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="inspector-tip-box" id="insp-c-tip"></div>
+              <div class="inspector-tip-box" id="insp-v-tip"></div>
+              <div class="card-subtle" id="insp-example"></div>
+            </aside>
+          </div>
+
+          <!-- Hunminjeongeum Articulation Origin SVG Strip -->
+          <div style="margin-top:28px;">
+            <h3 style="font-family:var(--font-serif);font-size:1.18rem;margin:0 0 6px;">なぜこの形？ — 訓民正音（フンミンジョンウム）発音器官の象形原理</h3>
+            <p style="margin:0;font-size:0.88rem;color:var(--ink-secondary);">
+              ハングルの基本5子音は、発音するときの<strong>舌・唇・歯・喉の形</strong>をそのまま図形化しています。形と音を結びつけると忘れません。
+            </p>
+            <div class="organ-grid">
+              <div class="organ-card">
+                <svg class="organ-svg" viewBox="0 0 64 64" aria-hidden="true">
+                  <rect width="64" height="64" rx="12" fill="#F2F6FA"/>
+                  <path d="M16 20 H44 V46" fill="none" stroke="#1D4E89" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M16 44 C26 42, 34 34, 38 24" fill="none" stroke="#C83E37" stroke-width="2.5" stroke-dasharray="3 3"/>
+                </svg>
+                <div class="organ-jamo">ㄱ → ㅋ → ㄲ</div>
+                <div class="organ-name">牙音（舌の奥）</div>
+                <div class="organ-note">舌の根元が喉をふさぐ折れ曲がった形（k/g）</div>
+              </div>
+              <div class="organ-card">
+                <svg class="organ-svg" viewBox="0 0 64 64" aria-hidden="true">
+                  <rect width="64" height="64" rx="12" fill="#F2F6FA"/>
+                  <path d="M20 18 V44 H46" fill="none" stroke="#1D4E89" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="20" cy="18" r="3.5" fill="#C83E37"/>
+                </svg>
+                <div class="organ-jamo">ㄴ → ㄷ → ㅌ</div>
+                <div class="organ-name">舌音（舌先）</div>
+                <div class="organ-note">舌先が上の歯茎にクイッとつく形（n/d/t）</div>
+              </div>
+              <div class="organ-card">
+                <svg class="organ-svg" viewBox="0 0 64 64" aria-hidden="true">
+                  <rect width="64" height="64" rx="12" fill="#F2F6FA"/>
+                  <rect x="18" y="18" width="28" height="28" rx="3" fill="none" stroke="#1D4E89" stroke-width="5"/>
+                  <line x1="22" y1="32" x2="42" y2="32" stroke="#C83E37" stroke-width="2" stroke-dasharray="3 2"/>
+                </svg>
+                <div class="organ-jamo">ㅁ → ㅂ → ㅍ</div>
+                <div class="organ-name">唇音（くちびる）</div>
+                <div class="organ-note">正面から見た四角い口の形（m/b/p）</div>
+              </div>
+              <div class="organ-card">
+                <svg class="organ-svg" viewBox="0 0 64 64" aria-hidden="true">
+                  <rect width="64" height="64" rx="12" fill="#F2F6FA"/>
+                  <path d="M32 15 L17 47 M32 25 L47 47" fill="none" stroke="#1D4E89" stroke-width="5.5" stroke-linecap="round"/>
+                  <polygon points="32,12 27,22 37,22" fill="#C83E37" opacity="0.75"/>
+                </svg>
+                <div class="organ-jamo">ㅅ → ㅈ → ㅊ</div>
+                <div class="organ-name">歯音（前歯）</div>
+                <div class="organ-note">鋭い前歯の形（s/j/ch）</div>
+              </div>
+              <div class="organ-card">
+                <svg class="organ-svg" viewBox="0 0 64 64" aria-hidden="true">
+                  <rect width="64" height="64" rx="12" fill="#F2F6FA"/>
+                  <circle cx="32" cy="32" r="14" fill="none" stroke="#1D4E89" stroke-width="5.5"/>
+                  <circle cx="32" cy="32" r="4" fill="#C83E37" opacity="0.7"/>
+                </svg>
+                <div class="organ-jamo">ㅇ → ㅎ</div>
+                <div class="organ-name">喉音（のど）</div>
+                <div class="organ-note">丸い喉の管の形（無音/ng/h）</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Double Consonants & Compound Vowels -->
+        <div class="tab-panel" id="panel-extra-jamo" role="tabpanel">
+          <h3 style="font-family:var(--font-serif);font-size:1.2rem;margin:0 0 6px;">濃音（쌍자음・5種類）— 息を止めて喉に力を入れる音</h3>
+          <p style="margin:0;font-size:0.88rem;color:var(--ink-secondary);">
+            同じ子音を2つ並べた文字。日本語の促音「っ」の直後に出る鋭い子音（例：「いっぱい」の「っぱ」）に似ています。
+          </p>
+          <div class="jamo-cards-grid" id="double-consonants-grid"></div>
+
+          <h3 style="font-family:var(--font-serif);font-size:1.2rem;margin:28px 0 6px;">合成母音（복합모음・11種類）— 基本母音の合体</h3>
+          <p style="margin:0;font-size:0.88rem;color:var(--ink-secondary);">
+            基本母音同士を組み合わせた母音。「エ（ㅐ/ㅔ）」「ワ（ㅘ）」「ウェ（ㅙ/ㅚ/ㅞ）」「ウォ（ㅝ）」「ウィ（ㅟ/ㅢ）」を覚えればすべての母音がコンプリートです。
+          </p>
+          <div class="jamo-cards-grid" id="compound-vowels-grid"></div>
+        </div>
+
+        <!-- Tab 3: Batchim 7 Representative Sounds -->
+        <div class="tab-panel" id="panel-batchim" role="tabpanel">
+          <div class="card" style="margin-bottom:18px;background:var(--bg-surface-warm);">
+            <h3 style="font-family:var(--font-serif);font-size:1.15rem;margin:0 0 6px;">パッチム（받침）の極意 — 27種類あっても「音は7つだけ！」</h3>
+            <p style="margin:0;font-size:0.9rem;color:var(--ink-secondary);">
+              ハングルの下部に置かれる終声子音を<strong>パッチム（下敷き）</strong>と呼びます。見た目はたくさんありますが、語末で単独発音されるときの音は<strong>ㄱ・ㄴ・ㄷ・ㄹ・ㅁ・ㅂ・ㅇ の7パターン</strong>に完全に集約されます。
+            </p>
+          </div>
+          <div class="batchim-grid" id="batchim-grid"></div>
+        </div>
+
+        <!-- Tab 4: Sound Distinction Dojo -->
+        <div class="tab-panel" id="panel-contrast" role="tabpanel">
+          <p style="margin:0 0 18px;font-size:0.92rem;color:var(--ink-secondary);">
+            日本語にはない<strong>「平音・激音・濃音」の3つ巴</strong>と、2種類の<strong>「オ（ㅗ/ㅓ）」「ウ（ㅜ/ㅡ）」</strong>。それぞれのカードをクリックして音の高さと息の強さを聴き比べてみましょう。
+          </p>
+          <div class="contrast-grid" id="sound-contrast-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2: 動かして学ぶ！ハングル実験室
+         ==================================================================== -->
+    <section class="section section-alt" id="labs">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">02 · INTERACTIVE KOREAN LABS</p>
+            <h2 class="section-title">動かして体得する「ハングル＆発音実験室」</h2>
+            <p class="section-desc">
+              読むだけでなく実際に手を動かして試せる4つのツールを用意しました。ハングル11,172文字のUnicode合成、日本人のつまずきやすい発音変化、ご自身の名前のハングル変換、2種類の数詞まで体験できます。
+            </p>
+          </div>
+        </div>
+
+        <div class="tabs-bar" id="labs-tabs" role="tablist" aria-label="実験室タブ">
+          <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-tab-target="panel-composer">
+            ① ハングル文字ビルダー
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="panel-pronrules">
+            ② 発音変化ルール図鑑（10法則）
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="panel-nameconv">
+            ③ 日本語名 → ハングル変換
+          </button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab-target="panel-numbers">
+            ④ 固有数詞・漢数詞（時刻＆ウォン）
+          </button>
+        </div>
+
+        <!-- Lab 1: Hangul Unicode Composer -->
+        <div class="tab-panel is-active" id="panel-composer" role="tabpanel">
+          <div class="lab-grid-2">
+            <div class="card">
+              <div class="jamo-picker-group">
+                <div class="jamo-picker-label">
+                  <span>1. 初声（頭の子音・19種）</span>
+                  <span class="tag tag-indigo">青</span>
+                </div>
+                <div class="jamo-btn-grid" id="composer-cho-grid"></div>
+              </div>
+
+              <div class="jamo-picker-group">
+                <div class="jamo-picker-label">
+                  <span>2. 中声（母音・21種）</span>
+                  <span class="tag tag-vermilion">朱</span>
+                </div>
+                <div class="jamo-btn-grid" id="composer-jung-grid"></div>
+              </div>
+
+              <div class="jamo-picker-group" style="margin-bottom:0;">
+                <div class="jamo-picker-label">
+                  <span>3. 終声（パッチム・28種）</span>
+                  <span class="tag tag-celadon">青磁</span>
+                </div>
+                <div class="jamo-btn-grid" id="composer-jong-grid"></div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="composer-result-box">
+                <span class="tag tag-indigo">リアルタイム Unicode 合成</span>
+                <div class="composer-big-char" id="composer-char">가</div>
+                <div id="composer-formula" style="display:flex;justify-content:center;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:10px;"></div>
+                <div id="composer-kana" style="font-size:1.08rem;font-weight:700;color:var(--ink-primary);margin-bottom:4px;"></div>
+                <div class="mono" id="composer-meta" style="font-size:0.78rem;color:var(--ink-muted);margin-bottom:16px;"></div>
+                <button type="button" class="btn btn-primary" id="composer-speak-btn" data-speak="가">🔊 合成した文字を発音</button>
+              </div>
+
+              <div style="margin-top:16px;">
+                <div style="font-size:0.82rem;font-weight:700;color:var(--ink-secondary);margin-bottom:8px;">定番の文字を一発で試す：</div>
+                <div class="preset-chips">
+                  <button type="button" class="chip-btn" data-composer-preset="18,0,4">한（韓）</button>
+                  <button type="button" class="chip-btn" data-composer-preset="0,18,8">글（文字）</button>
+                  <button type="button" class="chip-btn" data-composer-preset="0,13,1">국（国）</button>
+                  <button type="button" class="chip-btn" data-composer-preset="8,0,21">빵（パン）</button>
+                  <button type="button" class="chip-btn" data-composer-preset="1,8,23">꽃（花）</button>
+                  <button type="button" class="chip-btn" data-composer-preset="5,0,21">랑（사랑の愛）</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lab 2: Pronunciation Rules -->
+        <div class="tab-panel" id="panel-pronrules" role="tabpanel">
+          <p style="margin:0 0 18px;font-size:0.92rem;color:var(--ink-secondary);">
+            韓国語は「書いてある文字」と「実際の音」が変わる<strong>発音変化</strong>が体系的に起こります。下の10法則を押さえるだけで、リスニング力が劇的に変わります。
+          </p>
+          <div class="rule-list" id="pronunciation-rules-grid"></div>
+        </div>
+
+        <!-- Lab 3: Japanese Name / Kana -> Hangul Converter -->
+        <div class="tab-panel" id="panel-nameconv" role="tabpanel">
+          <div class="card" style="max-width:780px;margin:0 auto;">
+            <label for="kana-name-input" style="display:block;font-weight:700;font-size:0.96rem;margin-bottom:8px;">
+              ひらがな・カタカナで名前や日本の地名・食べ物を入力してください：
+            </label>
+            <input
+              type="text"
+              id="kana-name-input"
+              class="input-field"
+              value="たなか さくら"
+              placeholder="例：たなか さくら、とうきょう、ラーメン、さっぽろ"
+              autocomplete="off"
+            />
+            <div class="preset-chips">
+              <button type="button" class="chip-btn" data-kana-preset="たなか さくら">たなか さくら</button>
+              <button type="button" class="chip-btn" data-kana-preset="さとう けんじ">さとう けんじ</button>
+              <button type="button" class="chip-btn" data-kana-preset="たかはし ゆい">たかはし ゆい</button>
+              <button type="button" class="chip-btn" data-kana-preset="とうきょう">とうきょう</button>
+              <button type="button" class="chip-btn" data-kana-preset="おおさか">おおさか</button>
+              <button type="button" class="chip-btn" data-kana-preset="さっぽろ">さっぽろ</button>
+              <button type="button" class="chip-btn" data-kana-preset="ラーメン">ラーメン</button>
+            </div>
+
+            <div class="converted-output">
+              <div style="font-size:0.78rem;font-weight:700;color:var(--celadon-deep);letter-spacing:0.06em;margin-bottom:4px;">
+                韓国国立国語院 外来語表記法ベース 変換結果
+              </div>
+              <div class="converted-kr-huge" id="kana-output-kr">다나카 사쿠라</div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;">
+                <button type="button" class="btn btn-primary btn-sm" id="kana-speak-btn" data-speak="다나카 사쿠라">🔊 韓国語読みを聴く</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="kana-copy-btn">📋 ハングルをコピー</button>
+              </div>
+              <ul id="kana-output-notes" style="margin:14px 0 0;padding-left:18px;font-size:0.84rem;color:var(--ink-secondary);"></ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lab 4: Numbers / Time / Age / Won -->
+        <div class="tab-panel" id="panel-numbers" role="tabpanel">
+          <div class="card" style="margin-bottom:18px;">
+            <p style="margin:0;font-size:0.9rem;color:var(--ink-secondary);">
+              韓国語には<strong>「固有数詞（하나, 둘, 셋...）」</strong>と<strong>「漢数詞（일, 이, 삼...）」</strong>の2系統があり、なんと<strong>時刻は「時＝固有数詞」「分＝漢数詞」</strong>と混ぜて使います。スライダーを動かして感覚をつかみましょう！
+            </p>
+          </div>
+          <div class="num-controls">
+            <div class="num-result-card">
+              <span class="tag tag-vermilion">時刻（固有 ＋ 漢）</span>
+              <h3 style="margin:8px 0 6px;font-family:var(--font-serif);font-size:1.12rem;" id="num-time-display">3時15分</h3>
+              <div class="kr" id="num-time-kr" style="font-size:1.45rem;font-weight:700;color:var(--indigo-deep);margin-bottom:8px;">세 시 십오 분</div>
+              <div style="display:grid;gap:8px;margin-bottom:10px;">
+                <label style="font-size:0.8rem;">時 (1〜12)：<input type="range" id="num-hour" min="1" max="12" value="3" style="width:100%;" /></label>
+                <label style="font-size:0.8rem;">分 (0〜59)：<input type="range" id="num-minute" min="0" max="59" value="15" style="width:100%;" /></label>
+              </div>
+              <p id="num-time-note" style="font-size:0.8rem;color:var(--ink-secondary);margin:0 0 10px;"></p>
+              <button type="button" class="speak-btn" id="num-time-speak" data-speak="세 시 십오 분">🔊 時刻を聴く</button>
+            </div>
+
+            <div class="num-result-card">
+              <span class="tag tag-celadon">年齢（固有数詞）</span>
+              <h3 style="margin:8px 0 6px;font-family:var(--font-serif);font-size:1.12rem;" id="num-age-display">24歳</h3>
+              <div class="kr" id="num-age-kr" style="font-size:1.45rem;font-weight:700;color:var(--indigo-deep);margin-bottom:8px;">스물네 살</div>
+              <label style="display:block;font-size:0.8rem;margin-bottom:10px;">年齢 (1〜80)：<input type="range" id="num-age" min="1" max="80" value="24" style="width:100%;" /></label>
+              <p id="num-age-note" style="font-size:0.8rem;color:var(--ink-secondary);margin:0 0 10px;"></p>
+              <button type="button" class="speak-btn" id="num-age-speak" data-speak="스물네 살">🔊 年齢を聴く</button>
+            </div>
+
+            <div class="num-result-card">
+              <span class="tag tag-indigo">価格・ウォン（漢数詞）</span>
+              <h3 style="margin:8px 0 6px;font-family:var(--font-serif);font-size:1.12rem;" id="num-won-display">15,000 ウォン</h3>
+              <div class="kr" id="num-won-kr" style="font-size:1.45rem;font-weight:700;color:var(--indigo-deep);margin-bottom:8px;">만 오천 원</div>
+              <label style="display:block;font-size:0.8rem;margin-bottom:10px;">金額 (1,000〜100,000ウォン)：<input type="range" id="num-won" min="1000" max="100000" step="500" value="15000" style="width:100%;" /></label>
+              <p id="num-won-note" style="font-size:0.8rem;color:var(--ink-secondary);margin:0 0 10px;"></p>
+              <button type="button" class="speak-btn" id="num-won-speak" data-speak="만 오천 원">🔊 金額を聴く</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3: 実践フレーズ帳 ＆ 日本人向け文法エッセンス
+         ==================================================================== -->
+    <section class="section" id="phrases">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">03 · PHRASEBOOK &amp; GRAMMAR</p>
+            <h2 class="section-title">実践フレーズ48選 ＆ 日本語対応でわかる文法</h2>
+            <p class="section-desc">
+              現地ですぐ使える定番表現を6カテゴリに厳選。すべてのカードに<strong>実際の発音表記・単語分解・ゆっくり音声</strong>を備え、★ボタンで自分だけのマイ単語帳に保存できます。
+            </p>
+          </div>
+          <span class="tag tag-celadon" id="phrase-match-count">48 / 48 フレーズ表示中</span>
+        </div>
+
+        <div class="phrase-toolbar">
+          <div class="chip-row" id="phrase-cat-chips" role="group" aria-label="フレーズカテゴリ絞り込み">
+            <button type="button" class="chip-btn is-active" data-phrase-cat="all">すべて</button>
+            <button type="button" class="chip-btn" data-phrase-cat="greetings">あいさつ・基本</button>
+            <button type="button" class="chip-btn" data-phrase-cat="travel">旅行・交通</button>
+            <button type="button" class="chip-btn" data-phrase-cat="food">食堂・カフェ</button>
+            <button type="button" class="chip-btn" data-phrase-cat="shopping">買い物</button>
+            <button type="button" class="chip-btn" data-phrase-cat="kpop">推し活・SNS</button>
+            <button type="button" class="chip-btn" data-phrase-cat="emergency">緊急・困った時</button>
+            <button type="button" class="chip-btn" data-phrase-cat="saved">★ マイ単語帳</button>
+          </div>
+
+          <div class="phrase-search-wrap">
+            <label for="phrase-search" class="sr-only">フレーズを検索</label>
+            <input
+              type="search"
+              id="phrase-search"
+              class="input-field"
+              placeholder="キーワード検索（例：辛い、トイレ、推し、カフェ）"
+              style="padding:9px 14px;font-size:0.9rem;"
+            />
+          </div>
+        </div>
+
+        <div class="phrase-grid" id="phrase-grid"></div>
+
+        <!-- Grammar Essentials for Japanese Speakers -->
+        <div style="margin-top:52px;">
+          <p class="section-kicker">JAPANESE-FRIENDLY GRAMMAR</p>
+          <h3 style="font-family:var(--font-serif);font-size:1.55rem;margin:0 0 8px;">日本語との共通点で3倍速くわかる韓国語文法</h3>
+          <p style="margin:0;color:var(--ink-secondary);font-size:0.94rem;">
+            「私は コーヒーを 飲みます」＝「<span class="kr" style="font-weight:700;color:var(--indigo);">저는 커피를 마셔요</span>」のように、語順も助詞の働きも驚くほど日本語と一致します。
+          </p>
+
+          <div class="grammar-grid">
+            <!-- Grammar Card 1: Particles -->
+            <div class="card">
+              <span class="tag tag-indigo">文法コア ①</span>
+              <h4 style="font-family:var(--font-serif);font-size:1.15rem;margin:8px 0 6px;">助詞の対応表（パッチムの有無で選ぶだけ）</h4>
+              <p style="font-size:0.86rem;color:var(--ink-secondary);margin:0;">
+                韓国語の助詞は、直前の名詞に<strong>パッチムがあるか・ないか</strong>で2種類から選びます。
+              </p>
+              <table class="particle-table">
+                <thead>
+                  <tr>
+                    <th>日本語</th>
+                    <th>パッチム有</th>
+                    <th>パッチム無</th>
+                    <th>例文</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>〜は</td>
+                    <td class="kr"><strong>은</strong></td>
+                    <td class="kr"><strong>는</strong></td>
+                    <td class="kr">한국<strong>은</strong> / 저<strong>는</strong></td>
+                  </tr>
+                  <tr>
+                    <td>〜が</td>
+                    <td class="kr"><strong>이</strong></td>
+                    <td class="kr"><strong>가</strong></td>
+                    <td class="kr">가방<strong>이</strong> / 바다<strong>가</strong></td>
+                  </tr>
+                  <tr>
+                    <td>〜を</td>
+                    <td class="kr"><strong>을</strong></td>
+                    <td class="kr"><strong>를</strong></td>
+                    <td class="kr">밥<strong>을</strong> / 커피<strong>를</strong></td>
+                  </tr>
+                  <tr>
+                    <td>〜と</td>
+                    <td class="kr"><strong>과 / 하고</strong></td>
+                    <td class="kr"><strong>와 / 하고</strong></td>
+                    <td class="kr">빵<strong>과</strong> 우유</td>
+                  </tr>
+                  <tr>
+                    <td>〜に / で</td>
+                    <td colspan="2" class="kr"><strong>에</strong>（場所・時） / <strong>에서</strong>（動作の場所）</td>
+                    <td class="kr">서울<strong>에</strong> / 카페<strong>에서</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Grammar Card 2: Interactive Verb Conjugator -->
+            <div class="card">
+              <span class="tag tag-vermilion">文法コア ②</span>
+              <h4 style="font-family:var(--font-serif);font-size:1.15rem;margin:8px 0 8px;">ヘヨ体・過去・否定 活用ジェネレーター</h4>
+              <label for="verb-select" style="display:block;font-size:0.82rem;font-weight:700;color:var(--ink-secondary);margin-bottom:6px;">
+                動詞・形容詞を選ぶと「陽母音(ㅏ/ㅗ)→아요、陰母音→어요、하다→해요」と不規則活用を解説：
+              </label>
+              <select id="verb-select" class="input-field" style="padding:9px 12px;font-size:0.94rem;"></select>
+              <div id="verb-rule-note" style="font-size:0.83rem;color:var(--ink-secondary);background:var(--bg-hanji);padding:10px 12px;border-radius:9px;margin-top:10px;"></div>
+              <div class="conjugator-forms" id="verb-forms-grid"></div>
+            </div>
+          </div>
+
+          <!-- Grammar Card 3: Sino-Korean Cognates -->
+          <div class="card" style="margin-top:20px;">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+              <div>
+                <span class="tag tag-celadon">語彙のチート法則</span>
+                <h4 style="font-family:var(--font-serif);font-size:1.18rem;margin:6px 0 4px;">日本語と音がそっくりな漢字語20選（クリックで発音）</h4>
+                <p style="margin:0;font-size:0.87rem;color:var(--ink-secondary);">
+                  韓国語の語彙の約6割は漢字由来（漢字語）。日本語の音読みと規則的に対応するため、発音の対応をつかめば一気に語彙が爆発的に増えます。
+                </p>
+              </div>
+            </div>
+            <div class="hanja-grid" id="hanja-cognates-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SPONSOR BANNER #1: HisatorNotebook (Main Editorial PR)
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="スポンサー案内：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-card">
+          <div class="sponsor-logo-col">
+            <img
+              class="sponsor-logo"
+              src="./assets/hisator-logo.png"
+              width="74"
+              height="74"
+              alt="HisatorNotebook 公式アイコン"
+              decoding="async"
+            />
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+
+          <div>
+            <p class="sponsor-eyebrow">ALL-IN-ONE AI WORKSPACE · Windows / Android</p>
+            <h2 class="sponsor-title">韓国語の単語・文法・TOPIK対策・韓国旅行プランを、1つのノートに体系化。</h2>
+            <p class="sponsor-desc">
+              <strong>HisatorNotebook</strong> は、階層マインドマップ・自由ノート・PDFテキストへの直接ペン書き込み・広告なしの集中YouTube語学動画視聴・3大AI（ChatGPT / Gemini / Claude）連携・317資格試験対策を統合したオールインワン学習ワークスペースです。語学ノートや韓国旅のしおり作りにも最適です。
+            </p>
+            <ul class="sponsor-points">
+              <li>マインドマップ ＆ 2分割・4画面分割</li>
+              <li>PDF直接書き込み ＆ Office / Markdown 編集</li>
+              <li>3大AI ＆ 317資格試験対策パネル</li>
+              <li>広告なしの集中YouTube学習プレーヤー</li>
+            </ul>
+          </div>
+
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトを見る ↗
+            </a>
+            <span class="sponsor-platform-note">Windows 10/11 · Android 8.0+ · 30言語対応</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         SECTION 5: 韓国の文化・歴史ガイド
+         ==================================================================== -->
+    <section class="section section-alt" id="culture">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">04 · KOREAN CULTURE &amp; HERITAGE</p>
+            <h2 class="section-title">韓国の文化ガイド — 言葉の背景にある暮らしと美意識</h2>
+            <p class="section-desc">
+              言葉を深く理解する一番の近道は、その国の文化を知ること。韓食や韓屋・オンドルといった伝統から、敬語と年齢序列の理由、現代のK-カルチャーやデジタル社会まで丁寧に紐解きます。
+            </p>
+          </div>
+        </div>
+
+        <div class="editorial-banner">
+          <img
+            src="./assets/korea-culture.jpg"
+            width="1376"
+            height="768"
+            alt="韓屋の縁側に置かれた高麗青磁の茶器、土鍋トゥッペギ、真鍮のスプーンと箸、五方色のポジャギ"
+            loading="lazy"
+          />
+          <div class="editorial-banner-copy">
+            <span class="tag tag-ochre" style="align-self:flex-start;">CULTURAL INSIGHT</span>
+            <h3>「似ているのに、ここが違う」を楽しむ日韓カルチャー</h3>
+            <p>
+              漢字や箸の文化を共有するお隣の国だからこそ、<strong>器を持ち上げずにスプーンで食べるマナー</strong>や、<strong>年齢を確認して呼び方を決める礼儀</strong>、<strong>冬でも床が暖かいオンドル建築</strong>など、違いを知った瞬間に現地での発見がぐっと豊かになります。
+            </p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="speak-btn" data-speak="한국 문화">🔊 한국 문화（韓国文化）</button>
+              <button type="button" class="speak-btn" data-speak="정">🔊 정（情・ジョン）</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="chip-row" id="culture-cat-chips" style="margin-bottom:22px;" role="group" aria-label="文化カテゴリ絞り込み">
+          <button type="button" class="chip-btn is-active" data-culture-cat="all">すべて（7テーマ）</button>
+          <button type="button" class="chip-btn" data-culture-cat="food">食文化・マナー</button>
+          <button type="button" class="chip-btn" data-culture-cat="tradition">伝統建築・韓服・歳時記</button>
+          <button type="button" class="chip-btn" data-culture-cat="society">礼儀・人間関係</button>
+          <button type="button" class="chip-btn" data-culture-cat="modern">K-カルチャー・現代社会</button>
+        </div>
+
+        <div class="culture-grid" id="culture-cards-grid"></div>
+
+        <!-- History Digest Timeline -->
+        <div style="margin-top:38px;">
+          <h3 style="font-family:var(--font-serif);font-size:1.32rem;margin:0 0 6px;">3分でつかむ韓国史ダイジェスト（ハングル誕生と現代への歩み）</h3>
+          <p style="margin:0;font-size:0.88rem;color:var(--ink-secondary);">
+            旅行先の古宮・古墳・博物館めぐりが何倍も面白くなる4つの時代区分。
+          </p>
+          <div class="history-timeline" id="history-timeline"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6: 韓国の主要都市ガイド ＆ インタラクティブ地図
+         ==================================================================== -->
+    <section class="section" id="cities">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">05 · MAJOR CITIES &amp; INTERACTIVE MAP</p>
+            <h2 class="section-title">韓国の主要8都市マップ — ソウルから釜山・済州島・古都まで</h2>
+            <p class="section-desc">
+              韓国の魅力はソウルだけにとどまりません。KTX高速鉄道でわずか2時間圏内に広がる港町・古都・美食の街・火山島を、地図のピンまたはボタンから探検してみましょう。
+            </p>
+          </div>
+        </div>
+
+        <figure class="hero-artwork-frame" style="margin:0 0 28px;">
+          <img
+            src="./assets/korea-cities.jpg"
+            width="1376"
+            height="768"
+            alt="釜山の甘川文化村と広安大橋、慶州の石塔と紅葉、済州島の漢拏山と石垣・みかん畑を描いたパノラマ"
+            loading="lazy"
+          />
+          <figcaption class="hero-artwork-caption">
+            <span>釜山（부산）・慶州（경주）・済州島（제주도）— 地域ごとに表情が一変する韓国の旅</span>
+            <span style="color:var(--indigo);font-weight:700;">KTX高速鉄道で全国を縦断</span>
+          </figcaption>
+        </figure>
+
+        <div class="cities-explorer">
+          <!-- Interactive SVG Map of South Korea -->
+          <div class="korea-map-card">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
+              <strong style="font-family:var(--font-serif);font-size:1.05rem;">大韓民国 インタラクティブ地図</strong>
+              <span class="tag tag-vermilion">ピンをクリックして解説表示</span>
+            </div>
+
+            <svg
+              class="korea-svg-map"
+              viewBox="0 0 420 520"
+              role="img"
+              aria-label="韓国の主要8都市のインタラクティブ地図"
+            >
+              <!-- Subtle Sea Labels -->
+              <text x="48" y="275" font-size="11" fill="#5A7A99" font-family="'Noto Sans JP', sans-serif" letter-spacing="2">黄海（西海）</text>
+              <text x="342" y="218" font-size="11" fill="#5A7A99" font-family="'Noto Sans JP', sans-serif" letter-spacing="2">東海</text>
+              <text x="330" y="233" font-size="9.5" fill="#7390AC" font-family="'Noto Sans JP', sans-serif">（日本海）</text>
+              <text x="234" y="454" font-size="11" fill="#5A7A99" font-family="'Noto Sans JP', sans-serif" letter-spacing="2">南海・大韓海峡</text>
+
+              <!-- Northern landmass hint (above DMZ) -->
+              <path
+                d="M90 0 L282 0 L260 74 C228 84 188 86 155 96 C130 105 116 112 106 118 L85 95 Z"
+                fill="#E3E6E2"
+                stroke="#C3CAC4"
+                stroke-width="1"
+                opacity="0.7"
+              />
+
+              <!-- South Korea Mainland Silhouette -->
+              <path
+                d="M106 118
+                   C122 110, 140 101, 155 96
+                   C188 85, 226 84, 260 74
+                   C266 96, 276 114, 286 134
+                   C297 156, 305 184, 312 214
+                   C319 240, 326 262, 322 282
+                   C327 298, 328 320, 322 338
+                   C316 352, 312 362, 302 368
+                   C286 376, 268 384, 248 388
+                   C230 392, 214 400, 194 402
+                   C172 406, 154 414, 134 410
+                   C120 407, 110 396, 112 380
+                   C114 360, 120 338, 120 316
+                   C120 294, 114 274, 108 252
+                   C100 232, 102 216, 112 204
+                   C122 194, 128 182, 120 166
+                   C114 154, 112 140, 106 118 Z"
+                fill="#F7F1E3"
+                stroke="#8D9E9B"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+
+              <!-- DMZ Dashed Line -->
+              <path
+                d="M106 118 C124 110, 142 101, 155 96 C188 85, 226 84, 260 74"
+                fill="none"
+                stroke="#C83E37"
+                stroke-width="1.6"
+                stroke-dasharray="4 3"
+                opacity="0.7"
+              />
+
+              <!-- Jeju Island -->
+              <ellipse cx="142" cy="474" rx="34" ry="17" fill="#F7F1E3" stroke="#8D9E9B" stroke-width="2" />
+              <!-- Ulleungdo -->
+              <circle cx="376" cy="158" r="4.5" fill="#F7F1E3" stroke="#8D9E9B" stroke-width="1.5" />
+              <text x="360" y="175" font-size="9" fill="#5A7A99" font-family="'Noto Sans JP', sans-serif">鬱陵島</text>
+
+              <!-- Major KTX Rail Corridors -->
+              <g stroke="#2A7B6F" stroke-width="1.8" stroke-dasharray="5 4" fill="none" opacity="0.65">
+                <path d="M122 146 L158 132 L274 126" />
+                <path d="M158 132 L212 218 L266 288 L310 300 L300 356" />
+                <path d="M158 132 L180 228 L158 306" />
+              </g>
+
+              <!-- Air route to Jeju -->
+              <path d="M158 132 Q 112 310 138 472" fill="none" stroke="#1D4E89" stroke-width="1.3" stroke-dasharray="2 4" opacity="0.45" />
+
+              <!-- Legend -->
+              <g transform="translate(16, 18)">
+                <rect width="122" height="44" rx="8" fill="rgba(255,255,255,0.88)" stroke="#D4DDE6" stroke-width="1" />
+                <line x1="10" y1="16" x2="32" y2="16" stroke="#2A7B6F" stroke-width="2" stroke-dasharray="4 3" />
+                <text x="38" y="20" font-size="9.5" fill="#334155" font-family="'Noto Sans JP', sans-serif">主要KTX路線</text>
+                <line x1="10" y1="33" x2="32" y2="33" stroke="#1D4E89" stroke-width="1.5" stroke-dasharray="2 3" />
+                <text x="38" y="37" font-size="9.5" fill="#334155" font-family="'Noto Sans JP', sans-serif">国内線（済州）</text>
+              </g>
+
+              <!-- Interactive City Pins injected by app.js -->
+              <g id="korea-map-pins"></g>
+            </svg>
+
+            <div class="city-selector-row" id="city-selector-row" aria-label="都市切り替えボタン"></div>
+          </div>
+
+          <!-- Selected City Detail Panel -->
+          <div class="city-detail-card" id="city-detail-panel" aria-live="polite"></div>
+        </div>
+
+        <!-- Travel Practical Cheat Sheet -->
+        <div style="margin-top:36px;">
+          <h3 style="font-family:var(--font-serif);font-size:1.25rem;margin:0 0 6px;">韓国旅行 実務チートシート（出発前の4チェック）</h3>
+          <div class="travel-tips-grid" id="travel-tips-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 7: 実力チェッククイズ
+         ==================================================================== -->
+    <section class="section section-alt" id="quiz">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">06 · INTERACTIVE QUIZ ARENA</p>
+            <h2 class="section-title">韓国語＆韓国文化 実力チェッククイズ</h2>
+            <p class="section-desc">
+              学んだハングル・発音変化・フレーズ・文化＆都市の知識を音声つき4択クイズで腕試し！全問にわかりやすい解説がついています。
+            </p>
+          </div>
+        </div>
+
+        <div class="chip-row" id="quiz-mode-chips" style="justify-content:center;margin-bottom:22px;" role="group" aria-label="クイズ出題モード">
+          <button type="button" class="chip-btn is-active" data-quiz-mode="all">総合ミックス（10問）</button>
+          <button type="button" class="chip-btn" data-quiz-mode="hangul">ハングル読み（7問）</button>
+          <button type="button" class="chip-btn" data-quiz-mode="grammar">発音変化＆文法（7問）</button>
+          <button type="button" class="chip-btn" data-quiz-mode="phrase">フレーズ＆漢字語（7問）</button>
+          <button type="button" class="chip-btn" data-quiz-mode="culture">韓国文化＆都市（7問）</button>
+        </div>
+
+        <div class="quiz-shell" id="quiz-stage" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SPONSOR BANNER #2: Compact Pre-Footer PR Strip
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="スポンサー案内：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-compact">
+          <div class="sponsor-compact-left">
+            <img
+              class="sponsor-compact-logo"
+              src="./assets/hisator-logo.png"
+              width="52"
+              height="52"
+              alt="HisatorNotebook"
+              decoding="async"
+            />
+            <div class="sponsor-compact-text">
+              <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px;flex-wrap:wrap;">
+                <span class="sponsor-pr-badge">PR · 広告</span>
+                <span style="font-size:0.75rem;color:var(--ink-muted);">Windows / Android 対応 · 無料プランあり</span>
+              </div>
+              <h3>覚えた韓国語・推し活メモ・旅の計画を「自分だけのマインドマップ帳」に — HisatorNotebook</h3>
+              <p>階層マインドマップ・PDF書き込み・広告なしYouTube語学学習・3大AI・317資格試験対策を1つに統合。</p>
+            </div>
+          </div>
+          <a
+            class="btn btn-vermilion btn-sm"
+            id="ad-bottom-cta"
+            href="https://hisator-notebook.com/"
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+          >
+            公式サイトへ ↗
+          </a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Footer with Live Visitor Counter -->
+  <footer class="site-footer" id="visitor-counter-panel">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="#top" style="color:var(--ink-on-dark);">
+            <span class="brand-seal" aria-hidden="true">한</span>
+            <span class="brand-text">
+              <span class="brand-title">韓国語・韓国文化アトラス</span>
+              <span class="brand-sub" style="color:var(--ink-on-dark-muted);">Hangul &amp; Korea Atlas</span>
+            </span>
+          </a>
+          <p class="footer-brand-desc">
+            日本人がハングルの論理構造・発音変化・実践フレーズ・韓国文化・主要8都市を、自分のペースで楽しく体系的に学べる無料Web学習アトラス。
+          </p>
+        </div>
+
+        <div>
+          <strong style="font-size:0.88rem;letter-spacing:0.06em;text-transform:uppercase;color:#fff;">コンテンツ目次</strong>
+          <ul class="footer-nav-list">
+            <li><a href="#hangul">ハングル反切表・パッチム・聴き分け</a></li>
+            <li><a href="#labs">文字合成・発音変化・名前ハングル変換</a></li>
+            <li><a href="#phrases">実践フレーズ48選＆文法ジェネレーター</a></li>
+            <li><a href="#culture">韓国の文化ガイド＆歴史年表</a></li>
+            <li><a href="#cities">韓国主要8都市インタラクティブ地図</a></li>
+            <li><a href="#quiz">韓国語＆韓国文化 実力クイズ</a></li>
+          </ul>
+        </div>
+
+        <!-- Live Visitor Counter Card -->
+        <div class="footer-counter-card" aria-label="来客数カウンター">
+          <div class="vc-card-head">
+            <div class="vc-card-title">
+              <span class="vc-dot" id="vc-status-dot" aria-hidden="true"></span>
+              <span>来客数カウンター</span>
+            </div>
+            <span class="vc-date-badge" id="vc-today-date">----/--/-- (JST)</span>
+          </div>
+
+          <div class="vc-stats-grid">
+            <div class="vc-stat-box">
+              <span class="vc-stat-label">累計来客数</span>
+              <span class="vc-stat-num" id="footer-visitor-count">---</span>
+            </div>
+            <div class="vc-stat-box">
+              <span class="vc-stat-label">本日の来客</span>
+              <span class="vc-stat-num" id="footer-today-count">---</span>
+            </div>
+            <div class="vc-stat-box">
+              <span class="vc-stat-label">あなたの訪問</span>
+              <span class="vc-stat-num" id="personal-visit-count">1</span>
+            </div>
+          </div>
+
+          <p class="vc-status-note">
+            <span id="vc-status-note">集計データを読み込み中...</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 韓国語・韓国文化アトラス（Hangul &amp; Korea Atlas）</span>
+        <span>
+          PR・提供：<a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook（hisator-notebook.com）</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="ka-toast" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./labs.js"></script>
+  <script src="./counter.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
