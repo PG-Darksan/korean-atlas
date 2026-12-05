@@ -1909,10 +1909,16 @@ a:hover {
 }
 
 .city-selector-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
   margin-top: 14px;
+}
+
+.city-selector-row .chip-btn {
+  padding: 7px 6px;
+  text-align: center;
+  white-space: nowrap;
 }
 
 .city-detail-card {
@@ -2291,7 +2297,7 @@ a:hover {
 .toast {
   position: fixed;
   bottom: 22px;
-  right: 22px;
+  left: 50%;
   z-index: 200;
   background: var(--bg-ink-dark);
   color: #fff;
@@ -2300,14 +2306,16 @@ a:hover {
   font-size: 0.86rem;
   box-shadow: var(--shadow-lg);
   opacity: 0;
-  transform: translateY(10px);
+  transform: translateX(-50%) translateY(10px);
   pointer-events: none;
+  max-width: calc(100vw - 32px);
+  text-align: center;
   transition: opacity 200ms ease, transform 200ms ease;
 }
 
 .toast.is-visible {
   opacity: 1;
-  transform: translateY(0);
+  transform: translateX(-50%) translateY(0);
 }
 
 /* ---------- Responsive Breakpoints ---------- */
@@ -2348,5 +2356,6 @@ a:hover {
   .speed-toggle span.speed-txt { display: none; }
   .hero-metrics { grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
   .hero-metric-val { font-size: 1.12rem; }
+  .city-selector-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .vc-stats-grid { grid-template-columns: 1fr; }
 }
