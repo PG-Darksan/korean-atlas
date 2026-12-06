@@ -2,7 +2,7 @@
 
 日本人が韓国語を基礎から楽しく体系的に学び、あわせて韓国の文化・歴史・主要都市についても深く理解できるインタラクティブWeb学習サイトです。
 
-- **公開URL（GitHub Pages）**: https://pg-darksan.github.io/korean-atlas/
+- **公開URL（GitHub Pages）**: https://korean-atlas.hisator-notebook.com/
 - **スポンサー / PR**: [HisatorNotebook（hisator-notebook.com）](https://hisator-notebook.com/)
 
 ## 主な機能
